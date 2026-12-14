@@ -1,0 +1,30 @@
+[
+    {
+        "online": "20",
+        "maxonline": "1000",
+        "color": "00FFFF",
+        "x2": "true",
+        "key": "1424",
+        "name": "Developer",
+        "firstname": "Developer",
+        "secondname": "",
+        "url": "samara.blackrussia.online",
+        "ip": "188.127.241.74",
+        "port": "3026"
+
+    },
+    {
+        "online": "20",
+        "maxonline": "1000",
+        "color": "00FFFF",
+        "x2": "true",
+        "key": "1424",
+        "name": "Drk World",
+        "firstname": "Drk World",
+        "secondname": "",
+        "url": "samara.blackrussia.online",
+        "ip": "188.127.241.74",
+        "port": "3026"
+
+    }
+]
